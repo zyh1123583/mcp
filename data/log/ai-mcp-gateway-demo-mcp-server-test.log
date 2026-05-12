@@ -1,0 +1,107 @@
+2026-05-12T21:15:05.349+08:00  INFO 41104 --- [ai-mcp-gateway-demo-mcp-server-test] [main] cn.xfg.ai.mcp.server.test.Application    : Starting Application using Java 17.0.16 with PID 41104 (D:\xfg\ai-mcp-test\target\classes started by Admin in D:\xfg\ai-mcp-test)
+2026-05-12T21:15:05.350+08:00  INFO 41104 --- [ai-mcp-gateway-demo-mcp-server-test] [main] cn.xfg.ai.mcp.server.test.Application    : No active profile set, falling back to 1 default profile: "default"
+2026-05-12T21:15:05.725+08:00  INFO 41104 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8701 (http)
+2026-05-12T21:15:05.727+08:00  INFO 41104 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.1] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+2026-05-12T21:15:05.727+08:00  INFO 41104 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.1] using APR version [1.7.4].
+2026-05-12T21:15:05.729+08:00  INFO 41104 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.14 4 Jun 2024]
+2026-05-12T21:15:05.735+08:00  INFO 41104 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-12T21:15:05.735+08:00  INFO 41104 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.36]
+2026-05-12T21:15:05.759+08:00  INFO 41104 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-12T21:15:05.760+08:00  INFO 41104 --- [ai-mcp-gateway-demo-mcp-server-test] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 390 ms
+2026-05-12T21:15:06.032+08:00  INFO 41104 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2026-05-12T21:15:06.033+08:00  INFO 41104 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 1
+2026-05-12T21:15:06.033+08:00  INFO 41104 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2026-05-12T21:15:06.033+08:00  INFO 41104 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2026-05-12T21:15:06.034+08:00  INFO 41104 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2026-05-12T21:15:06.082+08:00  INFO 41104 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8701 (http) with context path '/'
+2026-05-12T21:15:06.087+08:00  INFO 41104 --- [ai-mcp-gateway-demo-mcp-server-test] [main] cn.xfg.ai.mcp.server.test.Application    : Started Application in 0.945 seconds (process running for 1.189)
+2026-05-12T21:15:13.794+08:00  INFO 41104 --- [ai-mcp-gateway-demo-mcp-server-test] [http-nio-8701-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-12T21:15:13.794+08:00  INFO 41104 --- [ai-mcp-gateway-demo-mcp-server-test] [http-nio-8701-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-12T21:15:13.795+08:00  INFO 41104 --- [ai-mcp-gateway-demo-mcp-server-test] [http-nio-8701-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-12T21:17:28.768+08:00  INFO 41104 --- [ai-mcp-gateway-demo-mcp-server-test] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-12T21:17:29.075+08:00  INFO 41104 --- [ai-mcp-gateway-demo-mcp-server-test] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-05-12T21:17:43.701+08:00  INFO 38760 --- [ai-mcp-gateway-demo-mcp-server-test] [main] cn.xfg.ai.mcp.server.test.Application    : Starting Application using Java 17.0.16 with PID 38760 (D:\xfg\ai-mcp-test\target\classes started by Admin in D:\xfg\ai-mcp-test)
+2026-05-12T21:17:43.702+08:00  INFO 38760 --- [ai-mcp-gateway-demo-mcp-server-test] [main] cn.xfg.ai.mcp.server.test.Application    : No active profile set, falling back to 1 default profile: "default"
+2026-05-12T21:17:44.061+08:00  INFO 38760 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8701 (http)
+2026-05-12T21:17:44.062+08:00  INFO 38760 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.1] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+2026-05-12T21:17:44.063+08:00  INFO 38760 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.1] using APR version [1.7.4].
+2026-05-12T21:17:44.065+08:00  INFO 38760 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.14 4 Jun 2024]
+2026-05-12T21:17:44.070+08:00  INFO 38760 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-12T21:17:44.070+08:00  INFO 38760 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.36]
+2026-05-12T21:17:44.095+08:00  INFO 38760 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-12T21:17:44.095+08:00  INFO 38760 --- [ai-mcp-gateway-demo-mcp-server-test] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 375 ms
+2026-05-12T21:17:44.369+08:00  INFO 38760 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2026-05-12T21:17:44.369+08:00  INFO 38760 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 1
+2026-05-12T21:17:44.369+08:00  INFO 38760 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2026-05-12T21:17:44.370+08:00  INFO 38760 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2026-05-12T21:17:44.370+08:00  INFO 38760 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2026-05-12T21:17:44.420+08:00  INFO 38760 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8701 (http) with context path '/'
+2026-05-12T21:17:44.425+08:00  INFO 38760 --- [ai-mcp-gateway-demo-mcp-server-test] [main] cn.xfg.ai.mcp.server.test.Application    : Started Application in 0.936 seconds (process running for 1.188)
+2026-05-12T21:18:20.197+08:00  INFO 38760 --- [ai-mcp-gateway-demo-mcp-server-test] [http-nio-8701-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-12T21:18:20.197+08:00  INFO 38760 --- [ai-mcp-gateway-demo-mcp-server-test] [http-nio-8701-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-12T21:18:20.197+08:00  INFO 38760 --- [ai-mcp-gateway-demo-mcp-server-test] [http-nio-8701-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-12T21:19:41.524+08:00  INFO 38760 --- [ai-mcp-gateway-demo-mcp-server-test] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-12T21:19:41.839+08:00  INFO 38760 --- [ai-mcp-gateway-demo-mcp-server-test] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-05-12T21:20:18.047+08:00  INFO 31096 --- [ai-mcp-gateway-demo-mcp-server-test] [main] cn.xfg.ai.mcp.server.test.Application    : Starting Application using Java 17.0.16 with PID 31096 (D:\xfg\ai-mcp-test\target\classes started by Admin in D:\xfg\ai-mcp-test)
+2026-05-12T21:20:18.048+08:00  INFO 31096 --- [ai-mcp-gateway-demo-mcp-server-test] [main] cn.xfg.ai.mcp.server.test.Application    : No active profile set, falling back to 1 default profile: "default"
+2026-05-12T21:20:18.419+08:00  INFO 31096 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8701 (http)
+2026-05-12T21:20:18.420+08:00  INFO 31096 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.1] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+2026-05-12T21:20:18.420+08:00  INFO 31096 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.1] using APR version [1.7.4].
+2026-05-12T21:20:18.422+08:00  INFO 31096 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.14 4 Jun 2024]
+2026-05-12T21:20:18.427+08:00  INFO 31096 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-12T21:20:18.427+08:00  INFO 31096 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.36]
+2026-05-12T21:20:18.452+08:00  INFO 31096 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-12T21:20:18.452+08:00  INFO 31096 --- [ai-mcp-gateway-demo-mcp-server-test] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 386 ms
+2026-05-12T21:20:18.634+08:00  INFO 31096 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2026-05-12T21:20:18.635+08:00  INFO 31096 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2026-05-12T21:20:18.635+08:00  INFO 31096 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2026-05-12T21:20:18.636+08:00  INFO 31096 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2026-05-12T21:20:18.687+08:00  INFO 31096 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8701 (http) with context path '/'
+2026-05-12T21:20:18.691+08:00  INFO 31096 --- [ai-mcp-gateway-demo-mcp-server-test] [main] cn.xfg.ai.mcp.server.test.Application    : Started Application in 0.857 seconds (process running for 1.1)
+2026-05-12T21:20:22.815+08:00  INFO 31096 --- [ai-mcp-gateway-demo-mcp-server-test] [http-nio-8701-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-12T21:20:22.815+08:00  INFO 31096 --- [ai-mcp-gateway-demo-mcp-server-test] [http-nio-8701-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-12T21:20:22.816+08:00  INFO 31096 --- [ai-mcp-gateway-demo-mcp-server-test] [http-nio-8701-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-12T21:21:16.373+08:00  INFO 31096 --- [ai-mcp-gateway-demo-mcp-server-test] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-12T21:21:16.685+08:00  INFO 31096 --- [ai-mcp-gateway-demo-mcp-server-test] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-05-12T21:21:18.813+08:00  INFO 37712 --- [ai-mcp-gateway-demo-mcp-server-test] [main] cn.xfg.ai.mcp.server.test.Application    : Starting Application using Java 17.0.16 with PID 37712 (D:\xfg\ai-mcp-test\target\classes started by Admin in D:\xfg\ai-mcp-test)
+2026-05-12T21:21:18.814+08:00  INFO 37712 --- [ai-mcp-gateway-demo-mcp-server-test] [main] cn.xfg.ai.mcp.server.test.Application    : No active profile set, falling back to 1 default profile: "default"
+2026-05-12T21:21:19.214+08:00  INFO 37712 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8701 (http)
+2026-05-12T21:21:19.216+08:00  INFO 37712 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.1] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+2026-05-12T21:21:19.216+08:00  INFO 37712 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.1] using APR version [1.7.4].
+2026-05-12T21:21:19.218+08:00  INFO 37712 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.14 4 Jun 2024]
+2026-05-12T21:21:19.223+08:00  INFO 37712 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-12T21:21:19.224+08:00  INFO 37712 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.36]
+2026-05-12T21:21:19.248+08:00  INFO 37712 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-12T21:21:19.248+08:00  INFO 37712 --- [ai-mcp-gateway-demo-mcp-server-test] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 413 ms
+2026-05-12T21:21:19.528+08:00  INFO 37712 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2026-05-12T21:21:19.528+08:00  INFO 37712 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 1
+2026-05-12T21:21:19.528+08:00  INFO 37712 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2026-05-12T21:21:19.529+08:00  INFO 37712 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2026-05-12T21:21:19.529+08:00  INFO 37712 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2026-05-12T21:21:19.578+08:00  INFO 37712 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8701 (http) with context path '/'
+2026-05-12T21:21:19.582+08:00  INFO 37712 --- [ai-mcp-gateway-demo-mcp-server-test] [main] cn.xfg.ai.mcp.server.test.Application    : Started Application in 1.005 seconds (process running for 1.272)
+2026-05-12T21:21:24.080+08:00  INFO 37712 --- [ai-mcp-gateway-demo-mcp-server-test] [http-nio-8701-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-12T21:21:24.080+08:00  INFO 37712 --- [ai-mcp-gateway-demo-mcp-server-test] [http-nio-8701-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-12T21:21:24.080+08:00  INFO 37712 --- [ai-mcp-gateway-demo-mcp-server-test] [http-nio-8701-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-12T21:22:41.927+08:00  INFO 37712 --- [ai-mcp-gateway-demo-mcp-server-test] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-12T21:22:42.234+08:00  INFO 37712 --- [ai-mcp-gateway-demo-mcp-server-test] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-05-12T21:23:08.678+08:00  INFO 31280 --- [ai-mcp-gateway-demo-mcp-server-test] [main] cn.xfg.ai.mcp.server.test.Application    : Starting Application using Java 17.0.16 with PID 31280 (D:\xfg\ai-mcp-test\target\classes started by Admin in D:\xfg\ai-mcp-test)
+2026-05-12T21:23:08.679+08:00  INFO 31280 --- [ai-mcp-gateway-demo-mcp-server-test] [main] cn.xfg.ai.mcp.server.test.Application    : No active profile set, falling back to 1 default profile: "default"
+2026-05-12T21:23:09.059+08:00  INFO 31280 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8701 (http)
+2026-05-12T21:23:09.060+08:00  INFO 31280 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.a.catalina.core.AprLifecycleListener   : An older version [1.3.1] of the Apache Tomcat Native library is installed, while Tomcat recommends a minimum version of [2.0.5]
+2026-05-12T21:23:09.061+08:00  INFO 31280 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.a.catalina.core.AprLifecycleListener   : Loaded Apache Tomcat Native library [1.3.1] using APR version [1.7.4].
+2026-05-12T21:23:09.063+08:00  INFO 31280 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.a.catalina.core.AprLifecycleListener   : OpenSSL successfully initialized [OpenSSL 3.0.14 4 Jun 2024]
+2026-05-12T21:23:09.068+08:00  INFO 31280 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-12T21:23:09.069+08:00  INFO 31280 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.36]
+2026-05-12T21:23:09.092+08:00  INFO 31280 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-12T21:23:09.092+08:00  INFO 31280 --- [ai-mcp-gateway-demo-mcp-server-test] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 394 ms
+2026-05-12T21:23:09.372+08:00  INFO 31280 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2026-05-12T21:23:09.372+08:00  INFO 31280 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 1
+2026-05-12T21:23:09.372+08:00  INFO 31280 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2026-05-12T21:23:09.373+08:00  INFO 31280 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2026-05-12T21:23:09.373+08:00  INFO 31280 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2026-05-12T21:23:09.408+08:00  INFO 31280 --- [ai-mcp-gateway-demo-mcp-server-test] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8701 (http) with context path '/'
+2026-05-12T21:23:09.413+08:00  INFO 31280 --- [ai-mcp-gateway-demo-mcp-server-test] [main] cn.xfg.ai.mcp.server.test.Application    : Started Application in 0.949 seconds (process running for 1.195)
+2026-05-12T21:23:16.797+08:00  INFO 31280 --- [ai-mcp-gateway-demo-mcp-server-test] [http-nio-8701-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-12T21:23:16.797+08:00  INFO 31280 --- [ai-mcp-gateway-demo-mcp-server-test] [http-nio-8701-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-12T21:23:16.798+08:00  INFO 31280 --- [ai-mcp-gateway-demo-mcp-server-test] [http-nio-8701-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
