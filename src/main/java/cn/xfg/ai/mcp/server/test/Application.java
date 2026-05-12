@@ -17,7 +17,7 @@ public class Application {
     public static void main(String[] args) {
         SpringApplication.run(Application.class, args);
     }
-
+///解决
     @Bean
     public ToolCallbackProvider testTools(TestService testService){
         return MethodToolCallbackProvider.builder()
